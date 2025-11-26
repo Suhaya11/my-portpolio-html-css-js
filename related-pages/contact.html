@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style.css">
+    <title>Document</title>
+    <style>
+        label {
+            text-align: left;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="header">
+            <h2>
+                <span> SUHAYA</span>
+
+            </h2>
+            <div class="headerNav">
+                <li class="navLink" id="home"><a href="/index.html">HOME</a></li>
+                <li class="navLink"><a href="projects.html">PROJECTS</a></li>
+                <li class="navLink"><a href="certification.html">CERTIFICATIONS</a></li>
+                <li class="navLink"><a href="contact.html">CONTACT ME</a></li>
+                <li class="navLink"><a href="about.html">ABOUT ME</a></li>
+            </div>
+            <i id="open" onclick="showMenu()">&equiv;</i>
+
+        </div>
+    </header>
+    <nav class="navLinks" id="navLinks">
+        <ul>
+            <i id="close" onclick="hideMenu()">&rarr;</i>
+            <li class="home"><a href="/index.html">HOME</a></li>
+            <li class="projects"><a href="/related-pages/projects.html">PROJECTS</a></li>
+            <li class="certifications"><a href="/related-pages/certification.html">CERTIFICATIONS</a></li>
+            <li class="contact"><a href="/related-pages/contact.html">CONTACT ME</a></li>
+            <li class="about"><a href="/related-pages/about.html">ABOUT ME</a></li>
+
+
+        </ul>
+    </nav>
+    <div class="empty">&nbsp;</div>
+
+    <section class="contactme">
+        <h1>CONTACT ME HERE</h1><br><br>
+        <form action="mailto:suhaya1082@gmail.com">
+            <label for="fullName"> Full Name: </label>
+            <input type="text" name="fullName" placeholder="'Full Nmae" required id="fullName"><br><br>
+            <label for="email"> Email: </label>
+
+            <input type="email" name="email" id="email" required placeholder="'Email Adress"><br><br>
+            <p>Please specify weather to make your name and email publicly</p>
+            <label for="showMyEmail">Show all: </label>
+            <input type="radio" name="radio" id="showMyEmail"><br>
+            <br>
+            <label for="doNotShowMyEmail"> Don't show all</label>
+            <input type="radio" name="radio" id="doNotShowMyEmail"><br><br>
+            <label for="showName"> Show name only</label>
+            <input type="radio" name="radio" id="showName"><br><br>
+            <label for="showEmail">Show email only: </label>
+            <input type="radio" id="showEmail" name="radio"><br>
+            <br>
+            <p>please note that the default is to hidde your information from unauthorized access</p>
+
+            <span>I contact you: </span>
+            <select name="reason" id="reason">
+                <option value="zumunci"> To contact each other time by time</option>
+                <option value="sanayya">To remaind you that we're togather</option>
+                <option value="taimako"> To seek your help from what ALLAH gave you</option>
+                <option value="collaboratio"> To collaborate with you on my project</option>
+                <option value="other"> For something you did not specify</option>
+            </select>
+            <section class="comment">
+                <h2>PLEASE LEAVE YOUR MESSAGE HERE</h2>
+
+
+                <textarea name="message" id="message"
+                    placeholder="Please leave your beautiful message here....."></textarea>
+                <input type="submit" value="message" name="message_button" id="message_button">
+
+
+                <p>Thank you for taking this survey!</p>
+        </form>
+    </section>
+    </section>
+
+    <div class="social">
+        <p>You can also reach me via any of my social media handle</p>
+        <span class="facebook"><a href="#">Facebook</a></span>
+        <span class="youtube"><a href="#">Youtube</a></span>
+        <span><a href="#">Instagram</a></span>
+        <apan class="tiktok"><a href="#">Tiktok</a></apan>
+    </div>
+
+
+    <footer> copyright &copy; 2024 SUHAYA</footer>
+
+
+    <script src="/script.js">
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="/style.css">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <header>
+        <div class="header">
+            <h2>
+                <span> SUHAYA</span>
+            </h2>
+            <div class="headerNav">
+                <li class="navLink" id="home"><a href="/index.html">HOME</a></li>
+                <li class="navLink"><a href="projects.html">PROJECTS</a></li>
+                <li class="navLink"><a href="certification.html">CERTIFICATIONS</a></li>
+                <li class="navLink"><a href="contact.html">CONTACT ME</a></li>
+                <li class="navLink"><a href="about.html">ABOUT ME</a></li>
+            </div>
+
+
+            <i id="open" onclick="showMenu()">&equiv;</i>
+
+        </div>
+    </header>
+    <nav class="navLinks" id="navLinks">
+        <ul>
+            <i id="close" onclick="hideMenu()">&rarr;</i>
+            <li class="home"><a href="/index.html">HOME</a></li>
+            <li class="projects"><a href="/related-pages/projects.html">PROJECTS</a></li>
+            <li class="certifications"><a href="/related-pages/certification.html">CERTIFICATIONS</a></li>
+            <li class="contact"><a href="/related-pages/contact.html">CONTACT ME</a></li>
+            <li class="about"><a href="/related-pages/about.html">ABOUT ME</a></li>
+
+
+        </ul>
+    </nav>
+    <main>
+        <div class="my_photo">
+            <img src="/img/my-phoo.jpg" alt="my photo">
+            <a href="/related-pages/contact.html">
+                <h2>Sulaiman Haladu Yau</h2>
+            </a>
+        </div>
+
+        <div class="aboutMe">
+
+            <p> Assalamu-Alaikum my name is Sulaiman Haladu Yau a student at aliko dangote university of science and
+                technology wudil
+
+            </p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut cum obcaecati assumenda velit omnis
+                doloremque magni eum fugit, ab quam sed libero dolor alias ducimus quasi possimus rerum, deserunt optio!
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore quos obcaecati fugit laudantium, sit
+                amet laborum? Nisi, itaque dicta! Cum quos voluptatum, facere beatae eum odio architecto vel debitis
+                incidunt!
+
+            </p>
+
+
+
+        </div>
+    </main>
+    <div class="collaborate">
+        <img src="/img/collaborate.png" alt=""> <br> <br>
+        <h3><a style="text-decoration: none; color:black;" href="contact.html">Collaborate</a></h3>
+    </div>
+    +<section class="comment">
+        <h2>PLEASE LEAVE YOUR COMMENT HERE</h2>
+        <form action="mailto:suhaya1082@gmail.com">
+
+            <textarea name="comment" id="comment"
+                placeholder="Please leave your beautiful comment here....."></textarea>
+            <input type="submit" value="Comment" name="comment_button" id="comment_button">
+
+        </form>
+        <p>Thank you for taking this survey!</p>
+
+        <footer> copyright &copy; 2024 SUHAYA</footer>
+
+
+        <!-- javascript to make menu clickable -->
+        <script src="/script.js">
+
+            var open = document.getElementById("open")
+            var navLinks = document.getElementById("navLinks");
+            function showMenu() {
+                navLinks.style.right = '0'
+                open.style.opacity = '0'
+            }
+            function hideMenu() {
+                navLinks.style.right = '-220px'
+                open.style.opacity = '1'
+            }
+        </script>
+</body>
+
+</html>

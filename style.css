@@ -1,0 +1,572 @@
+body,
+h1,
+h2,
+h3,
+nav,
+section,
+ul,
+li {
+  cursor: default;
+  padding: 0;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  overflow-x: hidden;
+  background-color: snow;
+}
+
+.headerNav {
+  display: none;
+}
+
+.header {
+  z-index: 1;
+  text-align: center;
+  background-color: #a80909;
+  padding: 10pxx 10px;
+  width: 100%;
+  position: fixed;
+  top: 0;
+}
+
+header h2 {
+  cursor: default;
+  border: solid rgb(107, 11, 163) 0;
+  padding: 15px;
+  border-radius: 20px;
+  text-align: center;
+  display: inline-block;
+  color: ghostwhite;
+  text-align: center;
+  margin-top: 0;
+  font-weight: bolder;
+}
+
+header #open {
+  cursor: pointer;
+  right: 8%;
+
+  font-size: 40px;
+  text-align: right;
+  margin-left: 100px;
+  position: absolute;
+  color: white;
+  border-radius: 40%;
+}
+
+.navLinks {
+  position: fixed;
+  right: -400px;
+  width: 200px;
+  background-color: rgba(7, 7, 7, 0.815);
+  padding: 10px;
+  padding-bottom: 100%;
+
+  top: 0;
+  z-index: 1;
+  height: 100%;
+  transition: 1s;
+}
+
+.navLinks ul {
+  position: fixed;
+}
+
+.navLinks li {
+  margin: 5px auto;
+  list-style: none;
+  line-height: 2em;
+  transition: 0.8s;
+}
+
+.navLinks li:hover {
+  border-bottom: #f89b70 4px solid;
+  display: inline-block;
+  font-size: 1.5em;
+}
+
+.navLinks #close {
+  cursor: pointer;
+  font-size: 20px;
+  margin-left: 90%;
+  margin-bottom: 20px;
+
+  padding: 4px;
+  display: inline-block;
+  color: #f3f7ed;
+
+  width: 40px;
+  font-size: 30px;
+  max-width: 50px;
+  max-height: 50px;
+  padding: 0;
+  transition: 0.5s;
+}
+
+.navLinks #close:hover {
+  background-color: red;
+  border-radius: 50%;
+  transform: rotateZ(360deg);
+  transform: rotateZ(360deg);
+  /* animation: rotateArrow 1 ease forwards; */
+}
+/* @keyframes rotateArrow {
+  0% {
+    transform: rotateX(0deg);
+  }
+  100% {
+    transform: rotateX(360deg);
+  }
+} */
+
+.navLinks li a {
+  text-decoration: none;
+  color: aliceblue;
+}
+
+.banner .welcome img {
+  margin-top: 56px;
+  margin-bottom: 0;
+  width: 100%;
+}
+
+.welcome {
+  box-sizing: border-box;
+  position: relative;
+}
+
+.banner .welcome h2 {
+  margin-top: 0;
+  text-align: center;
+  background-color: coral;
+  font-size: 17px;
+  padding: 10px;
+  position: absolute;
+  width: 100%;
+  top: 50;
+}
+
+.main-content h2 {
+  text-align: center;
+  color: darkmagenta;
+}
+
+.main-content .first-paragraph {
+  font-size: 19px;
+  font-family: initial;
+}
+
+.main-content {
+  margin: 10px;
+  color: #4b4b4b;
+}
+
+.quotes p {
+  border: slategrey 2px solid;
+  padding: 40px;
+  display: inline-block;
+  background-color: bisque;
+  margin: 20px;
+  border-radius: 10%;
+}
+
+.quotes {
+  text-align: center;
+  position: relative;
+}
+
+.quotes p:hover {
+  padding: 45px;
+  box-shadow: #4b4b4b 5px 5px;
+}
+
+#comment {
+  border: slategray solid 1px;
+  width: 190px;
+  height: 80px;
+  border-radius: 20px;
+  padding: 20px;
+  outline: none;
+  color: rgb(32, 32, 32);
+  background: transparent;
+}
+
+#comment:hover {
+  border: #f89b70 3px solid;
+}
+
+section.comment {
+  text-align: center;
+}
+
+.comment h2 {
+  font-size: 14px;
+  margin: 20px auto;
+  color: darkolivegreen;
+}
+
+#comment_button {
+  background-color: darkblue;
+  color: white;
+  margin: 10px;
+  border-radius: 10%;
+  padding: 5px;
+}
+
+#comment_button:hover {
+  padding: 7px;
+  border: solid blueviolet 2px;
+  background-color: red;
+}
+
+footer {
+  font-size: small;
+  margin-top: 10px;
+  background-color: #a80909;
+  text-align: center;
+  color: white;
+  padding: 5px;
+  bottom: 0px;
+  position: relative;
+}
+
+.quotes h2 {
+  color: #4b4b4b;
+  font-size: 17px;
+}
+
+.my_photo {
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  display: block;
+
+  margin-top: 100px;
+}
+
+.my_photo img {
+  border-radius: 70px;
+  max-width: 60%;
+  border: solid grey 4px;
+  display: block;
+
+  margin: auto 20%;
+}
+
+.aboutMe {
+  margin: 20px;
+}
+
+.my_photo a {
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.collaborate {
+  text-align: center;
+  position: reletive;
+  margin: 30px;
+  margin-bottom: 50px;
+}
+
+.collaborate h2 {
+  color: rgb(255, 0, 149);
+  background-color: antiquewhite;
+  padding: 10px;
+}
+
+.collaborate img {
+  width: 80%;
+}
+
+.collaborate h3 {
+  display: inline-block;
+  background-color: #f89b70;
+  padding: 10px;
+
+  border-radius: 40px;
+}
+
+.collaborate h3:hover {
+  padding: 13px;
+  background-color: #f75606;
+}
+
+.empty {
+  margin-bottom: 90px;
+}
+
+.contactme {
+  margin: 10%;
+  border: #4b4b4b 2px solid;
+  padding: 20px;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+  text-align: center;
+  background-color: #f3f7ed;
+  border-radius: 30px;
+}
+
+#message_button {
+  background-color: darkblue;
+  color: white;
+  margin: 10px;
+  border-radius: 10%;
+  padding: 5px;
+}
+
+#message_button:hover {
+  padding: 7px;
+  border: solid blueviolet 2px;
+  background-color: red;
+}
+
+#message {
+  border: slategray solid 1px;
+  width: 190px;
+  height: 80px;
+  border-radius: 20px;
+  padding: 20px;
+  outline: none;
+  color: rgb(32, 32, 32);
+  background: transparent;
+}
+
+#message:hover {
+  border: #f89b70 3px solid;
+}
+
+#fullName {
+  border: white 4px solid;
+  padding: 8px;
+  border-radius: 20px;
+  outline: none;
+}
+
+#fullName:hover {
+  border: #f89b70 solid 4px;
+}
+
+#email {
+  border: white 4px solid;
+  padding: 8px;
+  border-radius: 20px;
+  outline: none;
+}
+
+#email:hover {
+  border: #f89b70 solid 4px;
+}
+
+.social {
+  text-align: center;
+  width: 100%;
+}
+
+.social p {
+  margin: 30px auto;
+}
+
+.social span {
+  width: 25%;
+  display: inline-block;
+}
+
+.quote {
+  width: 60%;
+}
+
+.header .navLink {
+  display: none;
+}
+
+/* MEDIA QUERIES */
+@media screen and (min-width: 500px) {
+  .quote {
+    width: 140px;
+  }
+
+  .my_photo img {
+    max-width: 60%;
+    text-align: center;
+  }
+}
+
+@media screen and (min-width: 660px) {
+  .banner .welcome h2 {
+    font-size: large;
+
+    padding: 30px;
+  }
+
+  .header {
+    white-space: nowrap;
+    width: 100%;
+  }
+
+  .header h2 {
+    text-align: left;
+    width: 10%;
+    text-align: left;
+  }
+
+  .headerNav {
+    display: inline-block;
+    width: 90%;
+    text-align: right;
+  }
+
+  .header .navLink a {
+    color: rgb(255, 233, 36);
+
+    text-decoration: none;
+  }
+
+  .header .navLink a:hover {
+    background-color: #4b0707;
+    padding: 10px;
+    border-radius: 10px;
+    color: white;
+  }
+
+  .header .navLink {
+    width: 15%;
+    padding: 0;
+    text-align: right;
+    margin: auto 10px;
+    font-size: small;
+    left: 4px;
+    display: inline-block;
+  }
+
+  #ctpc {
+    margin-right: 5px;
+  }
+
+  #prj {
+    margin: 0;
+    width: 80px;
+  }
+
+  #home {
+    width: 50px;
+  }
+
+  header #open {
+    display: none;
+  }
+
+  .header h2 {
+    font-size: 25px;
+  }
+
+  .my_photo img {
+    border-radius: 70px;
+    max-width: 50%;
+    border: solid grey 4px;
+    display: block;
+
+    margin: auto 25%;
+  }
+}
+
+@media screen and (min-width: 816px) {
+  .quote {
+    width: 220px;
+  }
+
+  .header .navLink {
+    width: 12%;
+    text-align: right;
+  }
+
+  .my_photo img {
+    border-radius: 0px;
+    max-width: 30%;
+    border: solid grey 4px;
+    display: block;
+
+    margin: auto 35%;
+  }
+}
+
+.ctpc-img img {
+  max-width: 100%;
+  width: 60%;
+  margin: 20px 20%;
+  transition: 0.5s;
+  border: #82d10b solid 4px;
+}
+
+.ctpc-img img:hover {
+  width: 62%;
+  margin: 20px 19%;
+}
+
+.ctpc-img p {
+  text-align: left;
+  line-height: 1.4em;
+  letter-spacing: 1.5px;
+  color: #4b4b4b;
+}
+
+.ctpc-img p::first-line {
+  font-weight: bold;
+  color: black;
+}
+
+.ctpc-main {
+  text-align: center;
+  margin: 30px;
+}
+
+.ctpc-img h2 {
+  font-size: 20px;
+  background-color: saddlebrown;
+  padding: 10px;
+  color: white;
+  border-radius: 30px;
+}
+
+.ctpc-img h2:hover {
+  background-color: rgb(109, 53, 13);
+}
+
+.ctpc-main h2 {
+  border-bottom: #a80909 solid 5px;
+  display: inline-block;
+}
+.projectsWrapper {
+  text-align: center;
+  width: 100%;
+}
+.prjImg img {
+  width: 80vw;
+  height: 70vh;
+  border: #4b0707 2px solid;
+}
+.project .projectIntro {
+  line-height: 2em;
+  margin: 10px;
+  text-align: start;
+  letter-spacing: 1px;
+  font-family: 'Gill Sans', 'Gill Sans MT', 'Trebuchet MS', sans-serif;
+}
+.prjImg p {
+  font-weight: bold;
+}
+.project a {
+  text-decoration: none;
+  border: #a80909 solid 2px;
+  color: white;
+  padding: 8px;
+  background-color: #f75606;
+  border-radius: 14px;
+}

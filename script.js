@@ -11,3 +11,5 @@ function hideMenu() {
   navLinks.classList.add("hide");
 }
 document.addEventListener("scroll", hideMenu);
+
+

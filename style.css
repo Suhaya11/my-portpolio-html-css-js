@@ -191,10 +191,12 @@ header #open {
   width: 190px;
   height: 80px;
   border-radius: 20px;
-  padding: 20px;
+  padding: 10px;
   outline: none;
   color: rgb(32, 32, 32);
   background: transparent;
+  resize: none;
+  max-height: 80px;
 }
 
 #comment:hover {
@@ -569,4 +571,36 @@ footer {
   padding: 8px;
   background-color: #f75606;
   border-radius: 14px;
+}
+.individualProject {
+  margin-bottom: 50px;
+}
+.project a:hover {
+  background-color: darkblue;
+  padding: 10px;
+}
+.project h3 {
+  background-color: #f89b70;
+  display: inline-block;
+  padding: 10px;
+  border-radius: 20px;
+}
+.project h3:hover {
+  background-color: #f75606;
+  padding: 13px;
+}
+.project-btn {
+  display: inline-block;
+  margin-top: 20px;
+}
+.project-btn a {
+  text-decoration: none;
+  border: #a80909 solid 2px;
+  color: white;
+  padding: 10px;
+  background-color: #f75606;
+  border-radius: 14px;
+}
+.howItWorks {
+  text-align: left;
 }
